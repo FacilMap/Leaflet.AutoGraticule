@@ -9,3 +9,7 @@
     padding-left:2px;
     text-shadow: -2px 0 #FFFFFF, 0 2px #FFFFFF, 2px 0 #FFFFFF, 0 -2px #FFFFFF;
 }
+
+.leaflet-grid-label-large {
+    font-size: 1.25em;
+}
